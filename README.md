@@ -16,6 +16,8 @@ Building React and MERN stack web applications, along with practical tools for w
 
 ## 👋 About Me
 
+<img align="right" alt="Hello! Animated robot" width="260" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
+
 I'm Hasan Mahmud, a Computer Science and Engineering graduate focused on frontend and MERN stack development. I work with React, Node.js, Express, and MongoDB, and have hands-on experience building full-stack web applications and features across those tools.
 
 A growing part of my work involves data automation: scraping listings and leads with Playwright and Puppeteer, cleaning and structuring data into CSV and Excel outputs, and using local AI models such as Ollama to fill gaps in messy datasets. I'm currently exploring more ways to combine web development with data automation and AI-assisted solutions.
@@ -40,8 +42,8 @@ A growing part of my work involves data automation: scraping listings and leads 
   <tr>
     <td style="background-color:#161b22; border:1px solid #30363d; border-radius:8px; padding:14px 18px;">
       <b>Backend Development</b><br/><br/>
+      <a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/express/ffffff" alt="Express.js" width="32" height="32"/></a>
       <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="32" height="32"/></a>
-      &nbsp;<code>Express.js</code>
     </td>
   </tr>
   <tr><td style="height:12px;"></td></tr>
@@ -51,7 +53,8 @@ A growing part of my work involves data automation: scraping listings and leads 
       <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="32" height="32"/></a>
       <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" width="32" height="32"/></a>
       <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="32" height="32"/></a>
-      &nbsp;<code>JWT</code> <code>bcrypt</code>
+      <a href="https://jwt.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/jsonwebtokens/ffffff" alt="JWT" width="32" height="32"/></a>
+      &nbsp;<code>bcrypt</code>
     </td>
   </tr>
   <tr><td style="height:12px;"></td></tr>
@@ -69,7 +72,7 @@ A growing part of my work involves data automation: scraping listings and leads 
       <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="32" height="32"/></a>
       <a href="https://www.postman.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="32" height="32"/></a>
       <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="32" height="32"/></a>
-      &nbsp;<code>GitHub</code>
+      <a href="https://github.com/hasanposh" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" width="32" height="32"/></a>
     </td>
   </tr>
   <tr><td style="height:12px;"></td></tr>
@@ -77,7 +80,11 @@ A growing part of my work involves data automation: scraping listings and leads 
     <td style="background-color:#161b22; border:1px solid #30363d; border-radius:8px; padding:14px 18px;">
       <b>Data Automation &amp; Web Scraping</b><br/><br/>
       <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="32" height="32"/></a>
-      &nbsp;<code>Playwright</code> <code>Puppeteer</code> <code>pandas</code> <code>OpenPyXL</code> <code>Ollama</code>
+      <a href="https://playwright.dev/" target="_blank" rel="noreferrer"><img src="https://playwright.dev/img/playwright-logo.svg" alt="Playwright" width="32" height="32"/></a>
+      <a href="https://pptr.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/puppeteer/ffffff" alt="Puppeteer" width="32" height="32"/></a>
+      <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/pandas/ffffff" alt="pandas" width="32" height="32"/></a>
+      <a href="https://ollama.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ollama/ffffff" alt="Ollama" width="32" height="32"/></a>
+      &nbsp;<code>OpenPyXL</code>
     </td>
   </tr>
 </table>
